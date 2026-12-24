@@ -11,7 +11,7 @@
   "fcs_games_count": 0,
   "all_d1_games_count": 0,
   "non_d1_games_count": 0,
-  "prior_weight": 0,
+  "prior_weight": 0.0,
   "week": 0,
   "conferences": [],
   "sensitivity": [],
