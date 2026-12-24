@@ -1,0 +1,19 @@
+{
+  "season": 2027,
+  "membership_confirmed": false,
+  "postseason_confirmed": false,
+  "update_window": {
+    "opens": null,
+    "closes": null
+  },
+  "additional_postseason_checks": [],
+  "playoffs": {
+    "fbs_selection": null,
+    "fcs_selection": null
+  },
+  "bowls": {
+    "first_date": null,
+    "last_date": null,
+    "celebration_date": null
+  }
+}

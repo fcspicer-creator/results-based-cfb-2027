@@ -1,0 +1,1332 @@
+[
+  {
+    "team": "Abilene Christian",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "Air Force",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "Akron",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Alabama",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Alabama A&M",
+    "division": "fcs",
+    "conference": "SWAC - East"
+  },
+  {
+    "team": "Alabama State",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Alcorn State",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "App State",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Arizona",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Arizona State",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Arkansas",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Arkansas State",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Arkansas-Pine Bluff",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Army",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Auburn",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Austin Peay",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "Ball State",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Baylor",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Bethune-Cookman",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Boise State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Boston College",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Bowling Green",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Brown",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Bryant",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Bucknell",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Buffalo",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Butler",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "BYU",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Cal Poly",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "California",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Campbell",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Central Arkansas",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "Central Connecticut",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Central Michigan",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Charleston Southern",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Charlotte",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Chattanooga",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Chicago State",
+    "division": "fcs",
+    "conference": "FCS Independent"
+  },
+  {
+    "team": "Cincinnati",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Clemson",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Coastal Carolina",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Colgate",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Colorado",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Colorado State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Columbia",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Cornell",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Dartmouth",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Davidson",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Dayton",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Delaware",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Delaware State",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "Drake",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Duke",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Duquesne",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "East Carolina",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "East Tennessee State",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "East Texas A&M",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Eastern Illinois",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Eastern Kentucky",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "Eastern Michigan",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Eastern Washington",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Elon",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Florida",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Florida A&M",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Florida Atlantic",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Florida International",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Florida State",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Fordham",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Fresno State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Furman",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Gardner-Webb",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Georgetown",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Georgia",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Georgia Southern",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Georgia State",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Georgia Tech",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Grambling",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Hampton",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Harvard",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Hawai'i",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "Holy Cross",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Houston",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Houston Christian",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Howard",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "Idaho",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Idaho State",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Illinois",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Illinois State",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "Incarnate Word",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Indiana",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Indiana State",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "Iowa",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Iowa State",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Jackson State",
+    "division": "fcs",
+    "conference": "SWAC - East"
+  },
+  {
+    "team": "Jacksonville State",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "James Madison",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Kansas",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Kansas State",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Kennesaw State",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Kent State",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Kentucky",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Lafayette",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Lamar",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Lehigh",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Liberty",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Lindenwood",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Long Island University",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Louisiana",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Louisiana Tech",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Louisville",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "LSU",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Maine",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Marist",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Marshall",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Maryland",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Massachusetts",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "McNeese",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Memphis",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Mercer",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Mercyhurst",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Merrimack",
+    "division": "fcs",
+    "conference": "FCS Independents"
+  },
+  {
+    "team": "Miami",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Miami (OH)",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Michigan",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Michigan State",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Middle Tennessee",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Minnesota",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Mississippi State",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Mississippi Valley State",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Missouri",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Missouri State",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Monmouth",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Montana",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Montana State",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Morehead State",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Morgan State",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "Murray State",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "Navy",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "NC State",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Nebraska",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Nevada",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "New Hampshire",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "New Haven",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "New Mexico",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "New Mexico State",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Nicholls",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Norfolk State",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "North Alabama",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "North Carolina",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "North Carolina A&T",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "North Carolina Central",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "North Dakota",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "North Dakota State",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "North Texas",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Northern Arizona",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Northern Colorado",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Northern Illinois",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "Northern Iowa",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "Northwestern",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Northwestern State",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Notre Dame",
+    "division": "fbs",
+    "conference": "FBS Independents"
+  },
+  {
+    "team": "Ohio",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Ohio State",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Oklahoma",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Oklahoma State",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Old Dominion",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Ole Miss",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Oregon",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Oregon State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Penn State",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Pennsylvania",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Pittsburgh",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Portland State",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "Prairie View A&M",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Presbyterian",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Princeton",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Purdue",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Rhode Island",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Rice",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Richmond",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Robert Morris",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Rutgers",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Sacramento State",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Sacred Heart",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Sam Houston",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Samford",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "San Diego",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "San Diego State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "San José State",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "SE Louisiana",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "SMU",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "South Alabama",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "South Carolina",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "South Carolina State",
+    "division": "fcs",
+    "conference": "MEAC"
+  },
+  {
+    "team": "South Dakota",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "South Dakota State",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "South Florida",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Southeast Missouri State",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Southern",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Southern Illinois",
+    "division": "fcs",
+    "conference": "MVFC"
+  },
+  {
+    "team": "Southern Miss",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Southern Utah",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "St. Thomas",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Stanford",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Stephen F. Austin",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Stetson",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Stonehill",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Stony Brook",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Syracuse",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Tarleton State",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "TCU",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Temple",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Tennessee",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Tennessee State",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Tennessee Tech",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Texas",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Texas A&M",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Texas Southern",
+    "division": "fcs",
+    "conference": "SWAC"
+  },
+  {
+    "team": "Texas State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Texas Tech",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "The Citadel",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Toledo",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "Towson",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "Troy",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "Tulane",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Tulsa",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "UAB",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "UAlbany",
+    "division": "fcs",
+    "conference": "Coastal Athletic"
+  },
+  {
+    "team": "UC Davis",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "UCF",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "UCLA",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "UConn",
+    "division": "fbs",
+    "conference": "FBS Independents"
+  },
+  {
+    "team": "UL Monroe",
+    "division": "fbs",
+    "conference": "Sun Belt"
+  },
+  {
+    "team": "UNLV",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "USC",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "UT Martin",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "UT Rio Grande Valley",
+    "division": "fcs",
+    "conference": "Southland"
+  },
+  {
+    "team": "Utah",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Utah State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Utah Tech",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "UTEP",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "UTSA",
+    "division": "fbs",
+    "conference": "American Athletic"
+  },
+  {
+    "team": "Valparaiso",
+    "division": "fcs",
+    "conference": "Pioneer"
+  },
+  {
+    "team": "Vanderbilt",
+    "division": "fbs",
+    "conference": "SEC"
+  },
+  {
+    "team": "Villanova",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Virginia",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Virginia Tech",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "VMI",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Wagner",
+    "division": "fcs",
+    "conference": "NEC"
+  },
+  {
+    "team": "Wake Forest",
+    "division": "fbs",
+    "conference": "ACC"
+  },
+  {
+    "team": "Washington",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Washington State",
+    "division": "fbs",
+    "conference": "Pac-12"
+  },
+  {
+    "team": "Weber State",
+    "division": "fcs",
+    "conference": "Big Sky"
+  },
+  {
+    "team": "West Florida",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "West Georgia",
+    "division": "fcs",
+    "conference": "UAC"
+  },
+  {
+    "team": "West Virginia",
+    "division": "fbs",
+    "conference": "Big 12"
+  },
+  {
+    "team": "Western Carolina",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Western Illinois",
+    "division": "fcs",
+    "conference": "OVC"
+  },
+  {
+    "team": "Western Kentucky",
+    "division": "fbs",
+    "conference": "Conference USA"
+  },
+  {
+    "team": "Western Michigan",
+    "division": "fbs",
+    "conference": "Mid-American"
+  },
+  {
+    "team": "William & Mary",
+    "division": "fcs",
+    "conference": "Patriot"
+  },
+  {
+    "team": "Wisconsin",
+    "division": "fbs",
+    "conference": "Big Ten"
+  },
+  {
+    "team": "Wofford",
+    "division": "fcs",
+    "conference": "Southern"
+  },
+  {
+    "team": "Wyoming",
+    "division": "fbs",
+    "conference": "Mountain West"
+  },
+  {
+    "team": "Yale",
+    "division": "fcs",
+    "conference": "Ivy"
+  },
+  {
+    "team": "Youngstown State",
+    "division": "fcs",
+    "conference": "MVFC"
+  }
+]

@@ -1,0 +1,74 @@
+name: Validate and publish 2027 rankings
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 17 * * 0'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: rankings-2027
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Validate build and preseason invariants
+        run: |
+          python -m compileall -q .
+          if python -c "import json,sys;sys.exit(bool(json.load(open('latest.json')).get('games_count',0)))"; then
+            python -m unittest test_preseason -v
+          fi
+      - name: Calculate and validate
+        env:
+          LIVE_REQUEST: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Refresh rankings:')) }}
+          SCHEDULED: ${{ github.event_name == 'schedule' }}
+        run: |
+          if [[ "$LIVE_REQUEST" == "true" ]]; then
+            python build.py --refresh
+          elif [[ "$SCHEDULED" == "true" ]] && python -c "from season import require_live;from datetime import datetime,timezone;require_live(datetime.now(timezone.utc))" 2>/dev/null; then
+            python build.py --refresh
+          else
+            python build.py --snapshot
+          fi
+      - name: Save validated snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add games_2027.csv latest.json fcs_coverage.json official_playoffs.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update validated 2027 snapshot'
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+        if: vars.PAGES_ENABLED == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: vars.PAGES_ENABLED == 'true'
+        with:
+          path: site
+      - uses: actions/upload-artifact@v4
+        if: vars.PAGES_ENABLED != 'true'
+        with:
+          name: preseason-site
+          path: site
+  deploy:
+    if: vars.PAGES_ENABLED == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

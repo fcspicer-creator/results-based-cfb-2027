@@ -1,0 +1,2 @@
+# Refresh through GitHub
+The live refresh is intentionally locked until verified season_config.json membership and update dates. Once unlocked, fetch refresh-request.json on main, update requested_at to a unique UTC timestamp with the current blob SHA, and commit with a message beginning exactly `Refresh rankings:`. The workflow validates and publishes the complete report; check the workflow and latest.json. Ordinary pushes build the saved snapshot. No 2026 results enter the 2027 score.
